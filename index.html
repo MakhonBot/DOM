@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>HTML DOM!</title>
+    </head>
+    <style>
+        .Dwaekki{
+            color: rgb(115, 97, 165);
+            background: rgb(167, 166, 180);
+            padding: 5px;
+        }
+    </style>
+    <body>
+        <header>
+            <h3 id="WolfChan"><strong>Hello!</strong></h3>
+            <p>I dunno what to put here :/.</p>
+        </header>
+        <script>
+            let div = document.createElement('div');
+            div.id = "Leebit";
+            div.className = "Dwaekki";
+            div.innerHTML = "<strong>SKZ EVERYWHERE ALL AROUND THE WORLD!";
+            document.body.append(div);
+            let heading = document.getElementById('WolfChan');
+            heading.innerHTML = "Jiniret";
+            document.querySelector('header p').innerHTML = "<strong>HANQUOKKA";
+        </script>
+    </body>
+</html>
